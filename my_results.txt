@@ -1,0 +1,10 @@
+N=100 Calculation time: 0.00522 seconds
+N=200 Calculation time: 0.041066 seconds
+N=300 Calculation time: 0.092215 seconds
+N=400 Calculation time: 0.213777 seconds
+N=500 Calculation time: 0.451005 seconds
+N=600 Calculation time: 0.757685 seconds
+N=700 Calculation time: 1.26274 seconds
+N=800 Calculation time: 2.22853 seconds
+N=900 Calculation time: 5.66324 seconds
+N=1000 Calculation time: 7.85567 seconds
